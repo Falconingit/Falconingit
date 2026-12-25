@@ -21,6 +21,8 @@ My entire life I've struggled with a lack of control and people-pleasing habits,
 
 </details>
 
+Blinkies
+
 <img width="150" height="20" alt="tumblr_744f21cffe7b5fcf1cc9ee4ae43ca035_745f6e92_1280" src="https://github.com/user-attachments/assets/2712d4a9-6c56-46d2-a0c6-68dd37ce1d2a" />
 <img width="150" height="20" alt="tumblr_785f159a68de9ad05f14ef3a158bd7df_ef3b1d7e_1280" src="https://github.com/user-attachments/assets/818e8878-feb8-4894-9121-649e06a1590a" />
 <img width="150" height="20" alt="tumblr_fa67d9128b83b3892ce368daf4ac617e_eb6ef4cc_1280" src="https://github.com/user-attachments/assets/08096520-2d75-41a9-b831-e29f93d0a028" />
