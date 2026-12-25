@@ -19,6 +19,8 @@ Yes I know he is obviously a bad person, that's why I say 'unfortunately'.
 
 - I am apathetic to a lot of things, if nobody is being hurt I don't care
 
+- If we don't talk for a while I may forget who you are a little bit, I mean no harm by it
+
 </details>
 
 <details>
