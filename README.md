@@ -6,9 +6,9 @@
 <summary>'Why Griffith?'</summary>
 
 My entire life I've had issues with a lack of control and people-pleasing habits, It has led me to 'unfavorable incidents' with people I loved.
-I find comfort in being perceived as a commander, and bashing me will just make it worse.
+I find comfort in being perceived as a commander.
 
-Yes I know he is obviously a bad person, that's why I say 'unfortunately'.
+Yes I know he is obviously a bad person, it isn't something I wake up and choose, and bashing me for it only makes it worse.
 
 </details>
 
