@@ -36,4 +36,6 @@ Yes I know he is obviously a bad person, that's why I say 'unfortunately'.
 
 <img width="1050" height="61" alt="tumblr_3dcda303a2b88ca6b26ee81eeb42c723_747f3049_540" src="https://github.com/user-attachments/assets/104cb125-a2ea-4565-a32a-0d54c5d09f2e" />
 
-I could probably put something here huh
+<img width="1050" height="333" alt="40d41614a43155fcc1a11ba825e0e898" src="https://github.com/user-attachments/assets/cf75f57c-1d23-4449-915b-150b888a9321" />
+
+
