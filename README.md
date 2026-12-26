@@ -19,6 +19,8 @@ Yes I know he is obviously a bad person, it isn't a conscious choice, and harass
 
 - If we don't talk for a while I may forget who you are a little bit, I mean no harm by it
 
+- I can be possessive over things I am attached to
+
 </details>
 
 <details>
