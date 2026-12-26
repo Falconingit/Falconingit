@@ -8,7 +8,7 @@
 My entire life I've had issues with a lack of control and people-pleasing habits, It has led me to 'unfavorable incidents' with people I loved.
 I find comfort in being perceived as a commander.
 
-Yes I know he is obviously a bad person, it isn't something I wake up and choose, and bashing me for it only makes it worse.
+Yes I know he is obviously a bad person, it isn't a conscious choice, and harassment won't fix anything.
 
 </details>
 
