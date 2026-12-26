@@ -34,3 +34,8 @@ Yes I know he is obviously a bad person, that's why I say 'unfortunately'.
 
 </details>
 
+<img width="1050" height="61" alt="tumblr_3dcda303a2b88ca6b26ee81eeb42c723_747f3049_540" src="https://github.com/user-attachments/assets/104cb125-a2ea-4565-a32a-0d54c5d09f2e" />
+
+<ins> My ponies 🪽 </ins>
+
+<img width="220" height="220" alt="Screenshot 2026-12-26 115638 (1)" src="https://github.com/user-attachments/assets/d84d71cb-7ac8-4fbc-9eb5-f277b840e349" />
