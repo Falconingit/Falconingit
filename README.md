@@ -15,9 +15,7 @@ Yes I know he is obviously a bad person, that's why I say 'unfortunately'.
 <details>
 <summary>BYI</summary>
 
-- If I don't know you, don't expect me to care about your opinions on me, It's not a conscious choice
-
-- I am apathetic to a lot of things, if nobody is being hurt I don't care
+- I am apathetic to a lot of things, unless someone is being harmed/harassed
 
 - If we don't talk for a while I may forget who you are a little bit, I mean no harm by it
 
